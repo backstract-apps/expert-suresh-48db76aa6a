@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: expert-suresh-48db76aa6a-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: expert-suresh-48db76aa6a
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
